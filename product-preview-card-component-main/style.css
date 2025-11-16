@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+:root {
+    --Green-500: hsl(158, 36%, 37%);
+    --Green-700: hsl(158, 42%, 18%);
+
+
+    --Black: hsl(212, 21%, 14%);
+    --Grey: hsl(228, 12%, 48%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+
+}
+
+
+
+.container {
+    width: 375px;
+    height: auto;
+    margin: 30px auto;
+    background-color: var(--White);
+    border-radius: 10px;
+    padding-right: 30px;
+    padding-bottom: 3em;
+
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--Black);
+    background-color: var(--Cream);
+}
+
+
+.product-image {
+    width: 375px;
+    height: 341px;
+    border-radius: 10px 10px 0 0;
+    display: block;
+    margin: 0 auto;
+}
+
+
+.category {
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    color: var(--Grey);
+    margin: 30px 0px;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.desktop{
+    display: none;
+}
+
+.product-details {
+    margin-left: 30px;
+}
+
+
+.product-details .product-name {
+    font-family: 'Fraunces', serif !important;
+    font-weight: 700;
+    font-size: 26pt;
+    color: var(--Black);
+    margin: 30px 0px;
+
+}
+
+.description {
+    padding-bottom: 30px;
+    color: var(--Grey);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 17pt;
+}
+
+.product-details button {
+    display: block;
+    margin: 0 auto;
+    width: 288px;
+    height: 50px;
+    background-color: var(--Green-500);
+    border: none;
+    border-radius: 10px;
+    color: var(--White);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+.discount {
+    color: var(--Green-500);
+    font-family: 'Fraunces', serif !important;
+    font-size: 20pt;
+    font-weight: 700;
+}
+
+.old {
+    margin-left: 1em;
+    color: var(--Grey);
+    font-size: 11pt;
+    font-weight: 500;
+    position: relative;
+    bottom: 0.2em;
+    text-decoration: line-through;
+}
+
+h2 {
+    padding-bottom: 30px;
+}
+
+button img {
+    margin-right: 10px;
+}
+
+button:hover {
+    background-color: var(--Green-700);
+}
+
+@media (min-width: 500px) {
+
+body{
+    display: block;
+    margin: 25vh auto;
+}
+.container{
+        display: flex;
+        width: 610px;
+        padding-bottom: 0;
+        justify-content: center;
+        align-items: center;
+}
+
+.container .product-image{
+    width: 50%;
+    height: 510px;
+}
+
+.product-image {
+    display: none;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.desktop{
+    display: block;
+}
+
+
+
+
+
+
+}
